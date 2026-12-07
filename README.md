@@ -1,6 +1,6 @@
 ### Hi, I'm Tsue here 👋
 - 👨🏽‍💻 I’m a computer science student!
-- 🌱 I’m currently learning Python, NodeJS, Go, AWS and SQL.
+- 🌱 I’m learning a bit of everything. Lifelong learner.
 
 
 ### Tech & Tools Preference
