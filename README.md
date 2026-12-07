@@ -1,5 +1,5 @@
 ### Hi, I'm Tsue here 👋
-- 👨🏽‍💻 I’m a student!
+- 👨🏽‍💻 I’m a computer science student!
 - 🌱 I’m currently learning Python, NodeJS, Go, AWS and SQL.
 
 
